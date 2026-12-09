@@ -1,6 +1,6 @@
 # Bibliography
 
-BibTeX references for research on Byzantine-robust distributed and federated learning, intended for use with **biblatex and biber**.
+BibTeX references for research on Byzantine-robust distributed and federated learning, and on optimal transport and Wasserstein barycenters, intended for use with **biblatex and biber**.
 
 This repository serves as the shared bibliography for my thesis, research papers, and reports.
 
@@ -15,6 +15,7 @@ References are split by category. Each entry belongs to its **primary category**
 | [`attacks.bib`](attacks.bib) | [X] Attacks | Sources of implemented attacks, including ALIE and SignFlip, plus related poisoning, backdoor, and dataset ownership verification research. FullGradientNegation and SmallPerturbation are defined in `elmhamdi2018hidden`, stored in `protocols.bib`. |
 | [`theory.bib`](theory.bib) | [T] Theory | Theoretical foundations, resilience guarantees, and supporting references for the introduction and thesis discussions. |
 | [`libraries.bib`](libraries.bib) | [L] Libraries | The five systems compared with Krum in Chapter 7 and their companion papers: ByzFL, FedLab, Blades, FL-Byzantine-Library, and ByzPy. |
+| [`transport.bib`](transport.bib) | [O] Optimal transport | References for the geogossip paper: Wasserstein barycenters, Sinkhorn and Bregman projections, decentralized optimization, and Markovian sampling. |
 
 ## Usage
 
