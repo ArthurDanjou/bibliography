@@ -12,7 +12,7 @@ References are split by category. Each entry belongs to its **primary category**
 |---|---|---|
 | [`protocols.bib`](protocols.bib) | [P] Protocols | Seminal protocols reproduced by the simulation layer: NIPS 2017, ICML 2018, and ICML 2023 MoNNA, plus related protocol context. |
 | [`aggregation.bib`](aggregation.bib) | [A] Aggregation | Sources of implemented aggregation rules and pre-aggregation techniques, including future work on bucketing and client weighting. |
-| [`attacks.bib`](attacks.bib) | [X] Attacks | Sources of implemented attacks, including ALIE and SignFlip, plus related poisoning, backdoor, and dataset ownership verification research. FullGradientNegation and SmallPerturbation are defined in `elmhamdi2018hidden`, stored in `protocols.bib`. |
+| [`attacks.bib`](attacks.bib) | [X] Attacks | Sources of implemented attacks, including ALIE, SignFlip, and EMPIRE, plus related poisoning, backdoor, and dataset ownership verification research. FullGradientNegation and SmallPerturbation are defined in `elmhamdi2018hidden`, stored in `protocols.bib`. |
 | [`theory.bib`](theory.bib) | [T] Theory | Theoretical foundations, resilience guarantees, and supporting references for the introduction and thesis discussions. |
 | [`libraries.bib`](libraries.bib) | [L] Libraries | The five systems compared with Krum in Chapter 7 and their companion papers: ByzFL, FedLab, Blades, FL-Byzantine-Library, and ByzPy. |
 | [`transport.bib`](transport.bib) | [O] Optimal transport | References for the geogossip paper: Wasserstein barycenters, Sinkhorn and Bregman projections, decentralized optimization, and Markovian sampling. |
